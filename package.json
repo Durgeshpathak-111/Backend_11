@@ -1,0 +1,16 @@
+{
+  "name": "backend_11",
+  "version": "1.0.0",
+  "description": "a backend - youtube ",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Durgesh Pathak",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
